@@ -139,10 +139,8 @@ Every required check should have a passing result on the PR's head commit.
 
 ```
 ai_utils/               AI tool resources (markdown files)
-base.py                 Shared HTTP client and pipeline base classes
 extract.py              GitHub client and raw data extracted
 transform.py            Review and check analysis, build reports
-github_integration.py   Connects the GitHub logic to the pipeline
 main.py                 Command line entry point
 utils.py                Shared helpers (token loading and json saving)
 data/raw/               Raw API extracts (not committed)
