@@ -1,0 +1,202 @@
+[
+  {
+    "PR_NUMBER": 196528,
+    "PR_TITLE": "Update prek to 0.5.12",
+    "AUTHOR": "renovate[bot]",
+    "MERGE_DATE": "2026-12-04T13:25:39Z",
+    "CR_PASSED": true,
+    "CHECKS_PASSED": true,
+    "CHECKS_SOURCE": "required",
+    "FAILED_CHECKS": ""
+  },
+  {
+    "PR_NUMBER": 196532,
+    "PR_TITLE": "Use the action enums in the google_assistant trait tests",
+    "AUTHOR": "epenet",
+    "MERGE_DATE": "2026-12-04T13:41:25Z",
+    "CR_PASSED": true,
+    "CHECKS_PASSED": true,
+    "CHECKS_SOURCE": "required",
+    "FAILED_CHECKS": ""
+  },
+  {
+    "PR_NUMBER": 196533,
+    "PR_TITLE": "Use the action enums in the conversation default agent intents tests",
+    "AUTHOR": "epenet",
+    "MERGE_DATE": "2026-12-04T13:41:49Z",
+    "CR_PASSED": true,
+    "CHECKS_PASSED": true,
+    "CHECKS_SOURCE": "required",
+    "FAILED_CHECKS": ""
+  },
+  {
+    "PR_NUMBER": 196534,
+    "PR_TITLE": "Use the action enums in the conversation default agent tests",
+    "AUTHOR": "epenet",
+    "MERGE_DATE": "2026-12-04T13:42:06Z",
+    "CR_PASSED": true,
+    "CHECKS_PASSED": true,
+    "CHECKS_SOURCE": "required",
+    "FAILED_CHECKS": ""
+  },
+  {
+    "PR_NUMBER": 196535,
+    "PR_TITLE": "Use the action enums in the intent init tests",
+    "AUTHOR": "epenet",
+    "MERGE_DATE": "2026-12-04T13:42:29Z",
+    "CR_PASSED": true,
+    "CHECKS_PASSED": true,
+    "CHECKS_SOURCE": "required",
+    "FAILED_CHECKS": ""
+  },
+  {
+    "PR_NUMBER": 196536,
+    "PR_TITLE": "Use the action enums in the intent temperature tests",
+    "AUTHOR": "epenet",
+    "MERGE_DATE": "2026-12-04T13:42:52Z",
+    "CR_PASSED": true,
+    "CHECKS_PASSED": true,
+    "CHECKS_SOURCE": "required",
+    "FAILED_CHECKS": ""
+  },
+  {
+    "PR_NUMBER": 196537,
+    "PR_TITLE": "Use the action enums in the emulated_hue API tests",
+    "AUTHOR": "epenet",
+    "MERGE_DATE": "2026-12-04T13:43:16Z",
+    "CR_PASSED": true,
+    "CHECKS_PASSED": true,
+    "CHECKS_SOURCE": "required",
+    "FAILED_CHECKS": ""
+  },
+  {
+    "PR_NUMBER": 196538,
+    "PR_TITLE": "Use the action enums in the homekit cover tests",
+    "AUTHOR": "epenet",
+    "MERGE_DATE": "2026-12-04T13:43:44Z",
+    "CR_PASSED": true,
+    "CHECKS_PASSED": true,
+    "CHECKS_SOURCE": "required",
+    "FAILED_CHECKS": ""
+  },
+  {
+    "PR_NUMBER": 196539,
+    "PR_TITLE": "Use the action enums in the homekit heater cooler tests",
+    "AUTHOR": "epenet",
+    "MERGE_DATE": "2026-12-04T13:44:13Z",
+    "CR_PASSED": true,
+    "CHECKS_PASSED": true,
+    "CHECKS_SOURCE": "required",
+    "FAILED_CHECKS": ""
+  },
+  {
+    "PR_NUMBER": 196540,
+    "PR_TITLE": "Use the action enums in the homekit thermostat tests",
+    "AUTHOR": "epenet",
+    "MERGE_DATE": "2026-12-04T13:44:36Z",
+    "CR_PASSED": true,
+    "CHECKS_PASSED": true,
+    "CHECKS_SOURCE": "required",
+    "FAILED_CHECKS": ""
+  },
+  {
+    "PR_NUMBER": 196541,
+    "PR_TITLE": "Use the action enums in the homekit switch tests",
+    "AUTHOR": "epenet",
+    "MERGE_DATE": "2026-12-04T13:45:04Z",
+    "CR_PASSED": true,
+    "CHECKS_PASSED": true,
+    "CHECKS_SOURCE": "required",
+    "FAILED_CHECKS": ""
+  },
+  {
+    "PR_NUMBER": 196542,
+    "PR_TITLE": "Use the action enums in the homekit light tests",
+    "AUTHOR": "epenet",
+    "MERGE_DATE": "2026-12-04T13:45:28Z",
+    "CR_PASSED": true,
+    "CHECKS_PASSED": true,
+    "CHECKS_SOURCE": "required",
+    "FAILED_CHECKS": ""
+  },
+  {
+    "PR_NUMBER": 196543,
+    "PR_TITLE": "Use the action enums in the homekit media player tests",
+    "AUTHOR": "epenet",
+    "MERGE_DATE": "2026-12-04T13:46:00Z",
+    "CR_PASSED": true,
+    "CHECKS_PASSED": true,
+    "CHECKS_SOURCE": "required",
+    "FAILED_CHECKS": ""
+  },
+  {
+    "PR_NUMBER": 196544,
+    "PR_TITLE": "Use the action enums in more generic_hygrostat tests",
+    "AUTHOR": "epenet",
+    "MERGE_DATE": "2026-12-04T13:46:29Z",
+    "CR_PASSED": true,
+    "CHECKS_PASSED": true,
+    "CHECKS_SOURCE": "required",
+    "FAILED_CHECKS": ""
+  },
+  {
+    "PR_NUMBER": 196545,
+    "PR_TITLE": "Use the action enums in more tessie tests",
+    "AUTHOR": "epenet",
+    "MERGE_DATE": "2026-12-04T13:46:52Z",
+    "CR_PASSED": true,
+    "CHECKS_PASSED": true,
+    "CHECKS_SOURCE": "required",
+    "FAILED_CHECKS": ""
+  },
+  {
+    "PR_NUMBER": 196546,
+    "PR_TITLE": "Use the action enums in more html5 tests",
+    "AUTHOR": "epenet",
+    "MERGE_DATE": "2026-12-04T13:47:15Z",
+    "CR_PASSED": true,
+    "CHECKS_PASSED": true,
+    "CHECKS_SOURCE": "required",
+    "FAILED_CHECKS": ""
+  },
+  {
+    "PR_NUMBER": 196547,
+    "PR_TITLE": "Use the action enums in more mqtt tests",
+    "AUTHOR": "epenet",
+    "MERGE_DATE": "2026-12-04T13:47:38Z",
+    "CR_PASSED": true,
+    "CHECKS_PASSED": true,
+    "CHECKS_SOURCE": "required",
+    "FAILED_CHECKS": ""
+  },
+  {
+    "PR_NUMBER": 196548,
+    "PR_TITLE": "Use the action enums in more senz tests",
+    "AUTHOR": "epenet",
+    "MERGE_DATE": "2026-12-04T13:48:01Z",
+    "CR_PASSED": true,
+    "CHECKS_PASSED": true,
+    "CHECKS_SOURCE": "required",
+    "FAILED_CHECKS": ""
+  },
+  {
+    "PR_NUMBER": 196549,
+    "PR_TITLE": "Use the action enums in more template tests",
+    "AUTHOR": "epenet",
+    "MERGE_DATE": "2026-12-04T13:48:24Z",
+    "CR_PASSED": true,
+    "CHECKS_PASSED": true,
+    "CHECKS_SOURCE": "required",
+    "FAILED_CHECKS": ""
+  },
+  {
+    "PR_NUMBER": 196551,
+    "PR_TITLE": "Use the action enums in more color_extractor tests",
+    "AUTHOR": "epenet",
+    "MERGE_DATE": "2026-12-04T13:48:43Z",
+    "CR_PASSED": true,
+    "CHECKS_PASSED": true,
+    "CHECKS_SOURCE": "required",
+    "FAILED_CHECKS": ""
+  }
+]
