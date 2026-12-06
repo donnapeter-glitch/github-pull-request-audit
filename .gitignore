@@ -1,6 +1,6 @@
 .env
-venv/
+#venv/
 #data/
 data/raw
-.gitignore
+#.gitignore
 debug_pr.py
